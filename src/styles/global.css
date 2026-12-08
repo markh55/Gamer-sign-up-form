@@ -1,0 +1,125 @@
+@font-face {
+  font-family: "Orbitron";
+  src: url("../assets/fonts/orbitron/static/orbitron-800.ttf")
+    format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../assets/fonts/jetbrains-mono/static/jetbrains-mono-400.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color: #f1f4f8;
+  background: #111111;
+  font-family: "JetBrains Mono", monospace;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #111111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  width: min(1126px, 100%);
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 18px 20px 32px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: block;
+  width: 169px;
+  height: auto;
+}
+
+.ready-count {
+  color: #777a84;
+  font-size: 14px;
+  letter-spacing: 0.18em;
+  white-space: nowrap;
+}
+
+.hero {
+  margin-top: 52px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #a7aab2;
+}
+
+.hero h1 {
+  margin: 0;
+  color: #edf1f6;
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(30px, 9vw, 46px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+}
+
+.slashes {
+  margin-right: 10px;
+  color: #bff538;
+  letter-spacing: -0.18em;
+}
+
+.hero p {
+  margin: 18px 0 0;
+  color: #a7aab2;
+  letter-spacing: 0.22em;
+  line-height: 1.6;
+}
+
+.hero-subtext {
+  font-size: 13px;
+}
+
+.operator,
+.unassigned {
+  font-size: 14px;
+  color: #a7aab2;
+}
+
+.operator-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 46px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 28px 40px 48px;
+  }
+
+  .hero {
+    margin-top: 82px;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+  }
+}
