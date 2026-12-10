@@ -42,4 +42,8 @@ As there is no backend, form submission will be simulated using a short delay be
 
 ## Project Status
 
-Initial project setup completed. Sign-up form development has not yet started.
+The mobile and tablet layouts are complete, with responsive styling implemented for both screen sizes.
+
+I've chosen to follow a **mobile-first approach**, working from mobile to tablet and then desktop. I find this approach more practical because it's easier to scale components and layouts up for larger screens than to adapt a desktop layout down for smaller devices.
+
+Next up is completing the desktop layout and refining the responsive design across all screen sizes.
