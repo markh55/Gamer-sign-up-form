@@ -1,4 +1,5 @@
 import logo from "../assets/images/logo.svg";
+import Form from "../components/form";
 
 const Home = () => {
   return (
@@ -28,29 +29,9 @@ const Home = () => {
           <section className="operator">NEW OPERATOR</section>
           <section className="required">ALL REQUIRED</section>
         </div>
-
-        <form className="form">
-          <div className="input">
-            <label htmlFor="game-tag">Callsign</label>
-            <input id="game-tag" type="text" placeholder="e.g. Vortex_07" />
-            <p className="hint">Helper text goes here</p>
-          </div>
-
-          <div className="input">
-            <label htmlFor="email">Email</label>
-            <input id="email" type="text" placeholder="e.g. you@example.com" />
-          </div>
-
-          <div className="input">
-            <label htmlFor="password">Password</label>
-            <input id="password" type="text" />
-          </div>
-
-          <div className="input">
-            <label htmlFor="confirm-password">Confirm Password</label>
-            <input id="confirm-password" type="text" />
-          </div>
-        </form>
+        <div>
+          <Form />
+        </div>
       </section>
     </div>
   );
