@@ -1,4 +1,24 @@
+import { useState } from "react";
+import "../styles/form.css";
+import eyeIcon from "../assets/images/icon-eye.svg";
+import eyeOffIcon from "../assets/images/icon-eye-off.svg";
+
+const getStrength = (value: string) => {
+  let score = 0;
+  if (value.length >= 8) score++;
+  if (/[a-z]/.test(value) && /[A-Z]/.test(value)) score++;
+  if (/\d/.test(value)) score++;
+  if (/[^A-Za-z0-9]/.test(value)) score++;
+  return score;
+};
+
 const Form = () => {
+  const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
+  const [showConfirm, setShowConfirm] = useState(false);
+
+  const strength = getStrength(password);
+
   return (
     <form className="form">
       <div className="input">
@@ -14,12 +34,56 @@ const Form = () => {
 
       <div className="input">
         <label htmlFor="password">Password</label>
-        <input id="password" type="text" />
+        <div className="password-field">
+          <input
+            id="password"
+            type={showPassword ? "text" : "password"}
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+          <button
+            type="button"
+            className="eye-btn"
+            onClick={() => setShowPassword(!showPassword)}
+          >
+            <img
+              src={showPassword ? eyeOffIcon : eyeIcon}
+              alt={showPassword ? "Hide password" : "Show password"}
+            />
+          </button>
+        </div>
+        <div className="strength-bars">
+          {[0, 1, 2, 3].map((i) => (
+            <span
+              key={i}
+              className={i < strength ? "strength-bar active" : "strength-bar"}
+            />
+          ))}
+        </div>
+        <p className="hint">
+          At least 8 characters. Containing letters, numbers and special
+          characters
+        </p>
       </div>
 
       <div className="input">
         <label htmlFor="confirm-password">Confirm Password</label>
-        <input id="confirm-password" type="text" />
+        <div className="password-field">
+          <input
+            id="confirm-password"
+            type={showConfirm ? "text" : "password"}
+          />
+          <button
+            type="button"
+            className="eye-btn"
+            onClick={() => setShowConfirm(!showConfirm)}
+          >
+            <img
+              src={showConfirm ? eyeOffIcon : eyeIcon}
+              alt={showConfirm ? "Hide password" : "Show password"}
+            />
+          </button>
+        </div>
       </div>
 
       <div className="terms">

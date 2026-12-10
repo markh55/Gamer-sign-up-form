@@ -1,0 +1,171 @@
+.card {
+  position: relative;
+  height: auto;
+  border: 1px solid #a7aab2;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 20px;
+  height: 20px;
+  border-top: 3px solid #bff538;
+  border-left: 3px solid #bff538;
+}
+
+.card > .operator-row {
+  height: 46px;
+  padding: 0 10px;
+  border-bottom: 1px solid #a7aab2;
+  box-sizing: border-box;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 20px;
+  height: 20px;
+  border-bottom: 3px solid #bff538;
+  border-right: 3px solid #bff538;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 24px 20px;
+  background: #0d1117;
+}
+
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input label {
+  color: #a7aab2;
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.input label::before {
+  content: "> ";
+  color: #bff538;
+}
+
+.input input {
+  height: 48px;
+  padding: 0 16px;
+  background: #080b10;
+  border: 1px solid #4a5568;
+  color: #f1f4f8;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.input input::placeholder {
+  color: #6b7280;
+}
+
+.input input:focus {
+  outline: none;
+  border-color: #bff538;
+}
+
+.hint {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 52px;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+}
+
+.strength-bars {
+  display: flex;
+  gap: 8px;
+}
+
+.strength-bar {
+  flex: 1;
+  height: 4px;
+  background: #2d3748;
+}
+
+.strength-bar.active {
+  background: #bff538;
+}
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  color: #f1f4f8;
+  line-height: 1.6;
+}
+
+.terms input {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  accent-color: #bff538;
+}
+
+.terms a,
+.got-account a {
+  color: #bff538;
+  text-decoration: underline dotted;
+}
+
+.account-btn button {
+  width: 100%;
+  height: 48px;
+  background: #bff538;
+  border: none;
+  color: #0d1117;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  cursor: pointer;
+}
+
+.got-account p {
+  margin: 0;
+  text-align: center;
+  color: #f1f4f8;
+}
+
+.card {
+  background: #0d1117;
+}
+
+.card > .operator-row {
+  margin: 0 20px;
+  padding: 0;
+}
