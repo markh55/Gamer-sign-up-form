@@ -40,10 +40,23 @@ As there is no backend, form submission will be simulated using a short delay be
 - Installed and configured development tools.
 - Set up the initial README.
 
+## Design reference
+
+### Desktop
+<img width="1178" height="740" alt="Screenshot 2026-12-12 at 21 01 03" src="https://github.com/user-attachments/assets/8faf06a3-4f3c-4893-b7dc-0712b560e6e3" />
+
+### Tablet / medium size screen
+<img width="516" height="741" alt="Screenshot 2026-12-12 at 21 01 33" src="https://github.com/user-attachments/assets/85f08fcc-8a11-4a6c-8c3a-7988a9dca42b" />
+
+### Mobile
+<img width="249" height="711" alt="Screenshot 2026-12-12 at 21 01 48" src="https://github.com/user-attachments/assets/b5727d79-29c2-4f54-8649-060899c8160f" />
+
 ## Project Status
 
-The mobile and tablet layouts are complete, with responsive styling implemented for both screen sizes.
+The mobile, tablet and desktop layouts are now complete, with responsive styling implemented across all three screen sizes.
 
-I've chosen to follow a **mobile-first approach**, working from mobile to tablet and then desktop. I find this approach more practical because it's easier to scale components and layouts up for larger screens than to adapt a desktop layout down for smaller devices.
+I followed a **mobile-first approach**, working from mobile to tablet and then desktop. I find this approach more practical because it's easier to scale components and layouts up for larger screens than to adapt a desktop layout down for smaller devices.
 
-Next up is completing the desktop layout and refining the responsive design across all screen sizes.
+On desktop, the page uses a two-column split: the heading, operator ID and progress checklist sit on the left, with the sign-up form card on the right.
+
+Next up is the form functionality: validation, loading and success states, and accessibility improvements.
